@@ -1,0 +1,9317 @@
+[
+ {
+  "name": "1-Arm Cable Rows",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_seated_cable"
+ },
+ {
+  "name": "1-Arm Farmer Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 78,
+   "biceps": 0,
+   "lower_back": 42,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 48
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "1-Arm Lat Pulldown",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 28,
+   "triceps": 0,
+   "lats": 90,
+   "traps": 40,
+   "biceps": 58,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lat_pulldown"
+ },
+ {
+  "name": "Ab Wheel Rollout",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 30,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 25,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 88
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_ab_wheel"
+ },
+ {
+  "name": "Alternating DB Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_dumbbell"
+ },
+ {
+  "name": "Alternating Hammer Curl",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 84,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "Ankle and Big Toe Dorsiflexion",
+  "barbell": false,
+  "machine": false,
+  "set_type": "mobility",
+  "unit_duration": 45,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 72,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": null
+ },
+ {
+  "name": "Arm Over Arm Sled Pull",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 64,
+   "traps": 46,
+   "biceps": 52,
+   "lower_back": 30,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "1-Arm Tricep Pushdown",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_pushdown"
+ },
+ {
+  "name": "Axle Clean & Press (Clean Every Rep)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 70,
+   "triceps": 42,
+   "lats": 0,
+   "traps": 72,
+   "biceps": 22,
+   "lower_back": 58,
+   "glutes": 62,
+   "hamstrings": 0,
+   "quads": 58,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "clean_press_strongman"
+ },
+ {
+  "name": "Axle Clean & Press Away",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 70,
+   "triceps": 42,
+   "lats": 0,
+   "traps": 72,
+   "biceps": 22,
+   "lower_back": 58,
+   "glutes": 62,
+   "hamstrings": 0,
+   "quads": 58,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "clean_press_strongman"
+ },
+ {
+  "name": "Axle Press from Rack",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "ohp_press_strongman"
+ },
+ {
+  "name": "Back Raise",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 85,
+   "glutes": 64,
+   "hamstrings": 58,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 30
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "back_extension"
+ },
+ {
+  "name": "Band Around Knees Goblet Squat",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 60,
+   "hamstrings": 0,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_goblet"
+ },
+ {
+  "name": "Band Good Mornings",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 80,
+   "glutes": 70,
+   "hamstrings": 82,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 36
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "good_morning"
+ },
+ {
+  "name": "Band Pullaparts",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 66,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 52,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "rear_delt_fly"
+ },
+ {
+  "name": "Banded Good Mornings",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 80,
+   "glutes": 70,
+   "hamstrings": 82,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 36
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "good_morning"
+ },
+ {
+  "name": "Barbell Shrugs",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 95,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "shrug"
+ },
+ {
+  "name": "Barbell Skullcrushers",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_skullcrusher"
+ },
+ {
+  "name": "BB Curls",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_barbell"
+ },
+ {
+  "name": "BB Hip Thrust",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 92,
+   "hamstrings": 52,
+   "quads": 20,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 25
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "hip_thrust_barbell"
+ },
+ {
+  "name": "BB Row",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_barbell_bentover"
+ },
+ {
+  "name": "BB Russian Twists",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_cable_crunch"
+ },
+ {
+  "name": "BB Split Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "split_squat_bulgarian"
+ },
+ {
+  "name": "Bear Crawl Rock Backs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 30,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Bear Crawl Shoulder Touch",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 30,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Behind the Neck Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Belt Squat",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_hack_machine"
+ },
+ {
+  "name": "Bent Knee Calf Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 95,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "calf_raise_seated"
+ },
+ {
+  "name": "Bicep Tendon Wall Stretch",
+  "barbell": false,
+  "machine": false,
+  "set_type": "mobility",
+  "unit_duration": 45,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 40,
+   "bridge": 40,
+   "strength": 40,
+   "peaking": 40
+  },
+  "general_intensity": 6,
+  "family": null
+ },
+ {
+  "name": "Bird Dogs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 56
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "2\" Block Pull",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "4\" Block Pull",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Block Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Block Pull",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "3” Blocks Snatch Grip Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Board Bench Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "1 Board Bench Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "3 Board Bench Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "2 Board Bench Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "2 Board Close Grip Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 58,
+   "shoulders": 42,
+   "triceps": 80,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "triceps_closegrip_bench"
+ },
+ {
+  "name": "Box Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 93,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Box Jump",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 66,
+   "hamstrings": 42,
+   "quads": 72,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "jump_squat_box"
+ },
+ {
+  "name": "Box Pushups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Box Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Bradford Presses",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "90/90 Breathing",
+  "barbell": false,
+  "machine": false,
+  "set_type": "mobility",
+  "unit_duration": 45,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 40,
+   "bridge": 40,
+   "strength": 40,
+   "peaking": 40
+  },
+  "general_intensity": 6,
+  "family": null
+ },
+ {
+  "name": "Buffalo Bar Bench Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Buffalo Bar Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Cable Cross Overs",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 86,
+   "shoulders": 34,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "chest_fly_cable_pecdeck"
+ },
+ {
+  "name": "Cable Curls",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_preacher_cable"
+ },
+ {
+  "name": "Cable Lateral Raise",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 84,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 24,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "lateral_raise"
+ },
+ {
+  "name": "Cable Reverse Fly",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 66,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 52,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "rear_delt_fly"
+ },
+ {
+  "name": "Calf Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 95,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "calf_raise_standing"
+ },
+ {
+  "name": "Cambered Bar Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Cat/Cow",
+  "barbell": false,
+  "machine": false,
+  "set_type": "mobility",
+  "unit_duration": 45,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 40,
+   "bridge": 40,
+   "strength": 40,
+   "peaking": 40
+  },
+  "general_intensity": 6,
+  "family": null
+ },
+ {
+  "name": "Chest Supported Rows",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_chest_supported"
+ },
+ {
+  "name": "Chin-ups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 26,
+   "triceps": 0,
+   "lats": 86,
+   "traps": 38,
+   "biceps": 70,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "pull_up_chin_up"
+ },
+ {
+  "name": "Chinup Grip Pulldowns",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 28,
+   "triceps": 0,
+   "lats": 90,
+   "traps": 40,
+   "biceps": 70,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lat_pulldown"
+ },
+ {
+  "name": "Circus DB Clean & Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 70,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 72,
+   "biceps": 22,
+   "lower_back": 58,
+   "glutes": 62,
+   "hamstrings": 0,
+   "quads": 58,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "clean_press_strongman"
+ },
+ {
+  "name": "Clapping pushup",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Close Grip Slingshot",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 58,
+   "shoulders": 42,
+   "triceps": 80,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "triceps_closegrip_bench"
+ },
+ {
+  "name": "Closegrip Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 58,
+   "shoulders": 42,
+   "triceps": 80,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "triceps_closegrip_bench"
+ },
+ {
+  "name": "Closegrip Pushup",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Comp Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 25,
+   "bridge": 52,
+   "strength": 82,
+   "peaking": 100
+  },
+  "general_intensity": 96,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Comp Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 25,
+   "bridge": 52,
+   "strength": 82,
+   "peaking": 100
+  },
+  "general_intensity": 99,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Comp Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 25,
+   "bridge": 52,
+   "strength": 82,
+   "peaking": 100
+  },
+  "general_intensity": 96,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Conan's Wheel",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 52,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 62,
+   "hamstrings": 0,
+   "quads": 55,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Concentration Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "1\" Conv Deficit Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "3” Conv Block Pull",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Conventional Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 25,
+   "bridge": 52,
+   "strength": 82,
+   "peaking": 100
+  },
+  "general_intensity": 99,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Conventional Deadlift (Tech)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 93,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Conventional Deadlift Touch n Go w/ straps",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Copenhagen Plank",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 18,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Copenhagen Plank (Floor)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 18,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Copenhagen Plank Raise",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 18,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Couch Stretch",
+  "barbell": false,
+  "machine": false,
+  "set_type": "mobility",
+  "unit_duration": 45,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 40,
+   "bridge": 40,
+   "strength": 40,
+   "peaking": 40
+  },
+  "general_intensity": 6,
+  "family": null
+ },
+ {
+  "name": "3 Count Pause Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "5 Count Pause Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "DB Alternating Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "DB Arnold Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_db_seated"
+ },
+ {
+  "name": "DB Bench",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_dumbbell"
+ },
+ {
+  "name": "DB Cuban Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rotator_prehab"
+ },
+ {
+  "name": "DB Bench w/ Deep Stretch",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_dumbbell"
+ },
+ {
+  "name": "DB Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "DB Floor Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 74,
+   "shoulders": 45,
+   "triceps": 78,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_dumbbell"
+ },
+ {
+  "name": "DB Fly",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 86,
+   "shoulders": 34,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "chest_fly_cable_pecdeck"
+ },
+ {
+  "name": "DB Front Raise",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 20,
+   "shoulders": 80,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "front_raise"
+ },
+ {
+  "name": "DB Hammer Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 84,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "DB Incline Bench",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 76,
+   "shoulders": 68,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_barbell_incline"
+ },
+ {
+  "name": "DB Jumps",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 66,
+   "hamstrings": 42,
+   "quads": 72,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "jump_squat_box"
+ },
+ {
+  "name": "DB Lateral Raise",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 84,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 24,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "lateral_raise"
+ },
+ {
+  "name": "DB Military Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_db_seated"
+ },
+ {
+  "name": "DB Pull Overs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 45,
+   "shoulders": 0,
+   "triceps": 28,
+   "lats": 72,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "lat_pullover"
+ },
+ {
+  "name": "DB RDLs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "DB Rows",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_dumbbell_supported"
+ },
+ {
+  "name": "DB Shrugs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 95,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "shrug"
+ },
+ {
+  "name": "DB Zottman Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "Dead Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Deadbug",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 56
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Deadbug w/ Band on Feet",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 56
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Deadbug w/ Band Pullover",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 56
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Decline Push-ups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 82,
+   "shoulders": 46,
+   "triceps": 66,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Deficit DB RDL",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Depth Jumps",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 66,
+   "hamstrings": 42,
+   "quads": 72,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "jump_squat_box"
+ },
+ {
+  "name": "Depth Pushups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Diamond Pushups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Dicks Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Dips",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 68,
+   "shoulders": 46,
+   "triceps": 82,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "dip"
+ },
+ {
+  "name": "Double Overhand 1” Conv Deficit Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Drag Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "Drop Pushups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Duck Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 56,
+   "hamstrings": 0,
+   "quads": 72,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lunge_walking"
+ },
+ {
+  "name": "Elbows Out DB Extensions",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_overhead_ext"
+ },
+ {
+  "name": "Extra Wide Bench Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "EZ Bar Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_barbell"
+ },
+ {
+  "name": "Face Pulls",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 66,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 52,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "face_pull"
+ },
+ {
+  "name": "Feet Up Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Farmers Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 78,
+   "biceps": 0,
+   "lower_back": 42,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 48
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Floor Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 74,
+   "shoulders": 45,
+   "triceps": 78,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Foam Roller Lat Release Rotation",
+  "barbell": false,
+  "machine": false,
+  "set_type": "mobility",
+  "unit_duration": 45,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 40,
+   "bridge": 40,
+   "strength": 40,
+   "peaking": 40
+  },
+  "general_intensity": 6,
+  "family": null
+ },
+ {
+  "name": "Front Foot Elevated Split Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "split_squat_bulgarian"
+ },
+ {
+  "name": "Front Plank",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 26,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 72
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Front Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 22,
+   "biceps": 0,
+   "lower_back": 42,
+   "glutes": 60,
+   "hamstrings": 0,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "squat_barbell_front"
+ },
+ {
+  "name": "Front Plank w/ Band Row",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "GHR",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 50,
+   "glutes": 58,
+   "hamstrings": 86,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "glute_ham_raise"
+ },
+ {
+  "name": "Glute Bridge",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 86,
+   "hamstrings": 46,
+   "quads": 18,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "hip_thrust_barbell"
+ },
+ {
+  "name": "Glute Kickback",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 92,
+   "hamstrings": 52,
+   "quads": 20,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 25
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "triceps_pushdown"
+ },
+ {
+  "name": "Goblet Pause Squat",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 60,
+   "hamstrings": 0,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_goblet"
+ },
+ {
+  "name": "Goblet Squat",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 60,
+   "hamstrings": 0,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_goblet"
+ },
+ {
+  "name": "Good Mornings",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 80,
+   "glutes": 70,
+   "hamstrings": 82,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 36
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "good_morning"
+ },
+ {
+  "name": "Hack Squat",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 35,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_hack_machine"
+ },
+ {
+  "name": "Halting Conventional Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Halting Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Hamstring Curls",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 95,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "leg_curl"
+ },
+ {
+  "name": "Hand Switch Pushups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Hanging Leg Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_hanging_raise"
+ },
+ {
+  "name": "High Bar Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "High Isometric Conventional Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "High Isometric Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "High Pin Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Hussafell Stone",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 20,
+   "traps": 80,
+   "biceps": 52,
+   "lower_back": 82,
+   "glutes": 76,
+   "hamstrings": 66,
+   "quads": 46,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Incline Bench",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 76,
+   "shoulders": 68,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_barbell_incline"
+ },
+ {
+  "name": "Incline DB Fly",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 86,
+   "shoulders": 68,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "chest_fly_cable_pecdeck"
+ },
+ {
+  "name": "Inverted Rows",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_chest_supported"
+ },
+ {
+  "name": "Iso Hold DB Lateral Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 84,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 24,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "lateral_raise"
+ },
+ {
+  "name": "Iso Hold Hammer Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 84,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_dumbbell"
+ },
+ {
+  "name": "Iso Hold Pushups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "JM Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 58,
+   "shoulders": 42,
+   "triceps": 80,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "triceps_closegrip_bench"
+ },
+ {
+  "name": "KB Swing",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "kb_swing"
+ },
+ {
+  "name": "Keg Carry",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 20,
+   "traps": 80,
+   "biceps": 0,
+   "lower_back": 46,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Keg Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "ohp_press_strongman"
+ },
+ {
+  "name": "Landmine Cossack Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lunge_walking"
+ },
+ {
+  "name": "Landmine Floor Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 42,
+   "shoulders": 78,
+   "triceps": 55,
+   "lats": 0,
+   "traps": 30,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_db_seated"
+ },
+ {
+  "name": "Landmine Hack Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 35,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_hack_machine"
+ },
+ {
+  "name": "Landmine Half Kneeling Single Arm Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 42,
+   "shoulders": 78,
+   "triceps": 55,
+   "lats": 0,
+   "traps": 30,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_db_seated"
+ },
+ {
+  "name": "Landmine RDL",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Landmine Reverse Lunge",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lunge_walking"
+ },
+ {
+  "name": "Landmine Rotation",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 25,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "core_cable_crunch"
+ },
+ {
+  "name": "Landmine Single Arm Jerk",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 42,
+   "shoulders": 78,
+   "triceps": 55,
+   "lats": 0,
+   "traps": 30,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_press"
+ },
+ {
+  "name": "Landmine Single Arm Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 42,
+   "shoulders": 78,
+   "triceps": 55,
+   "lats": 0,
+   "traps": 30,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_db_seated"
+ },
+ {
+  "name": "Landmine Single Arm Push Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 42,
+   "shoulders": 78,
+   "triceps": 55,
+   "lats": 0,
+   "traps": 30,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_press"
+ },
+ {
+  "name": "Landmine Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Lat Pulldowns",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 28,
+   "triceps": 0,
+   "lats": 90,
+   "traps": 40,
+   "biceps": 58,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lat_pulldown"
+ },
+ {
+  "name": "Lateral Lunges",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lunge_walking"
+ },
+ {
+  "name": "Lateral Step Up",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "step_up"
+ },
+ {
+  "name": "Leg Extensions",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 95,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "leg_extension"
+ },
+ {
+  "name": "Leg Press/Hack Squat",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 35,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "leg_press"
+ },
+ {
+  "name": "Log Clean & Press (Clean Every Rep)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 70,
+   "triceps": 42,
+   "lats": 0,
+   "traps": 72,
+   "biceps": 22,
+   "lower_back": 58,
+   "glutes": 62,
+   "hamstrings": 0,
+   "quads": 58,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "clean_press_strongman"
+ },
+ {
+  "name": "Log Clean & Press Away",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 70,
+   "triceps": 42,
+   "lats": 0,
+   "traps": 72,
+   "biceps": 22,
+   "lower_back": 58,
+   "glutes": 62,
+   "hamstrings": 0,
+   "quads": 58,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "clean_press_strongman"
+ },
+ {
+  "name": "Log Press from Rack",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "ohp_press_strongman"
+ },
+ {
+  "name": "Low Bar Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Low Box Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Low Isometric Conventional Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Low Isometric Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Low Pin Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Lunges",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lunge_walking"
+ },
+ {
+  "name": "Machine Chest Press",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_machine"
+ },
+ {
+  "name": "Machine Military Press",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "shoulder_press_machine"
+ },
+ {
+  "name": "MB Russian Twists",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_cable_crunch"
+ },
+ {
+  "name": "Meadows Rows",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_chest_supported"
+ },
+ {
+  "name": "Military Push-ups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Neutral Grip Chinups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 26,
+   "triceps": 0,
+   "lats": 86,
+   "traps": 38,
+   "biceps": 70,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "pull_up_chin_up"
+ },
+ {
+  "name": "Neutral Grip Pulldowns",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 28,
+   "triceps": 0,
+   "lats": 90,
+   "traps": 40,
+   "biceps": 58,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "lat_pulldown"
+ },
+ {
+  "name": "Neutral Grip Pushup",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "Ninja Box Jump",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 66,
+   "hamstrings": 42,
+   "quads": 72,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "jump_squat_box"
+ },
+ {
+  "name": "Nordic Curl (Regression)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 50,
+   "glutes": 58,
+   "hamstrings": 86,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "glute_ham_raise"
+ },
+ {
+  "name": "Overhead DB Extensions",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_overhead_ext"
+ },
+ {
+  "name": "Overhead Dicks Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Overhead Pin Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Overhead Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Pallof Press",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 18,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 56
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Pause Above the Knee Conv Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Pause Above the Knee Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Pause Below the Knee Conv Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Pause Below the Knee Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Pause Front Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 22,
+   "biceps": 0,
+   "lower_back": 42,
+   "glutes": 60,
+   "hamstrings": 0,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_front"
+ },
+ {
+  "name": "Pause High Bar Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Pause Leg Press/Hack Squat",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 35,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "leg_press"
+ },
+ {
+  "name": "Pause Off the Floor Conv Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Pause Off the Floor Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Pause Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Pause Squat (Halfway Down)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Pause Squat (Halfway Up)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Paused At Knee Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Pec Deck",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 86,
+   "shoulders": 34,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "chest_fly_cable_pecdeck"
+ },
+ {
+  "name": "Pendlay Row",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_pendlay"
+ },
+ {
+  "name": "Plate Front Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 20,
+   "shoulders": 80,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "front_raise"
+ },
+ {
+  "name": "Plate Front Raises with Twist",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 20,
+   "shoulders": 80,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "front_raise"
+ },
+ {
+  "name": "Plate Twists",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_cable_crunch"
+ },
+ {
+  "name": "Plyo Push-up",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 66,
+   "hamstrings": 42,
+   "quads": 72,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "push_up"
+ },
+ {
+  "name": "Power Clean",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 74,
+   "biceps": 25,
+   "lower_back": 62,
+   "glutes": 64,
+   "hamstrings": 50,
+   "quads": 60,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "clean_power_hang"
+ },
+ {
+  "name": "Power Stairs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 42,
+   "quads": 62,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Preacher Curls",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 92,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "curl_preacher_cable"
+ },
+ {
+  "name": "Pull Throughs",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 40,
+   "glutes": 84,
+   "hamstrings": 58,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "cable_pull_through"
+ },
+ {
+  "name": "Pullups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 28,
+   "triceps": 0,
+   "lats": 90,
+   "traps": 40,
+   "biceps": 58,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "pull_up_chin_up"
+ },
+ {
+  "name": "Push Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 82,
+   "triceps": 64,
+   "lats": 0,
+   "traps": 42,
+   "biceps": 0,
+   "lower_back": 24,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 46,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "push_press"
+ },
+ {
+  "name": "Pushups w/ Deep Stretch",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 66,
+   "shoulders": 46,
+   "triceps": 60,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "push_up"
+ },
+ {
+  "name": "RDL w/ Band Around Hips",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "RDLs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Rear Foot Elevated Split Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "split_squat_bulgarian"
+ },
+ {
+  "name": "Reverse Band Bench",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Reverse Band Conv Deadlift",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 58,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Reverse Band Deadlift",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 58,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Reverse Band Squat",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Reverse Band Sumo Deadlift",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 58,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Reverse Grip Tricep Pushdown",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_pushdown"
+ },
+ {
+  "name": "Reverse Hack Squat",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 35,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "squat_hack_machine"
+ },
+ {
+  "name": "Reverse Hyper",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 80,
+   "glutes": 72,
+   "hamstrings": 55,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 28
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "back_extension"
+ },
+ {
+  "name": "Sandbag Carry",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 20,
+   "traps": 80,
+   "biceps": 0,
+   "lower_back": 46,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Seal Rows",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_chest_supported"
+ },
+ {
+  "name": "Seated Military Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Seated Rows",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_seated_cable"
+ },
+ {
+  "name": "Shrugs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 95,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "shrug"
+ },
+ {
+  "name": "Side Plank",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 12,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 18,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 66
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Side Plank w/ Rotation",
+  "barbell": false,
+  "machine": false,
+  "set_type": "hold",
+  "unit_duration": 35,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 12,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 25,
+   "glutes": 18,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 66
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_plank_pallof"
+ },
+ {
+  "name": "Single Leg Calf Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 95,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "calf_raise_standing"
+ },
+ {
+  "name": "Single Leg Reverse Hyper",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 80,
+   "glutes": 72,
+   "hamstrings": 55,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 28
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "back_extension"
+ },
+ {
+  "name": "Skullcrusher",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_skullcrusher"
+ },
+ {
+  "name": "Skullcrushers (Standing)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_skullcrusher"
+ },
+ {
+  "name": "SL Glute Bridge",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 86,
+   "hamstrings": 46,
+   "quads": 18,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "hip_thrust_barbell"
+ },
+ {
+  "name": "SL Hip Thrust",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 92,
+   "hamstrings": 52,
+   "quads": 20,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 25
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "hip_thrust_barbell"
+ },
+ {
+  "name": "SL Leg Press/Hack Squat",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 35,
+   "quads": 90,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "leg_press"
+ },
+ {
+  "name": "Sled Drag",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 55,
+   "hamstrings": 42,
+   "quads": 62,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Slingshot Bench",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Snatch Grip Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Snatch Grip RDL",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Snatch Grip Tempo Deadlifts (4:0:4)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Split Squat (Glute Emphasis)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "split_squat_bulgarian"
+ },
+ {
+  "name": "Split Squat (Quad Emphasis)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "split_squat_bulgarian"
+ },
+ {
+  "name": "Spoto Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Squat Jump",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "jump_squat_box"
+ },
+ {
+  "name": "Squat Morning",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 80,
+   "glutes": 70,
+   "hamstrings": 82,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 36
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "good_morning"
+ },
+ {
+  "name": "SSB Box Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "SSB Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Staggered RDL w/ Pause",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Staggered Stance RDLs",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Step Up Jumps",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 38,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 22,
+   "bridge": 52,
+   "strength": 62,
+   "peaking": 55
+  },
+  "general_intensity": 66,
+  "family": "jump_squat_box"
+ },
+ {
+  "name": "Step Ups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 20,
+   "glutes": 74,
+   "hamstrings": 46,
+   "quads": 80,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "step_up"
+ },
+ {
+  "name": "Stone Loading",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 62,
+   "biceps": 52,
+   "lower_back": 82,
+   "glutes": 76,
+   "hamstrings": 66,
+   "quads": 46,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "strongman_load"
+ },
+ {
+  "name": "Stone Over Bar",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 62,
+   "biceps": 52,
+   "lower_back": 82,
+   "glutes": 76,
+   "hamstrings": 66,
+   "quads": 46,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 50
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "strongman_load"
+ },
+ {
+  "name": "Straight Arm Pulldown",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 22,
+   "lats": 80,
+   "traps": 20,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 25
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "lat_pullover"
+ },
+ {
+  "name": "3” Sumo Block Pull",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Sumo Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 25,
+   "bridge": 52,
+   "strength": 82,
+   "peaking": 100
+  },
+  "general_intensity": 99,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Sumo Deadlift (Tech)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 93,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "1” Sumo Deficit Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Sumo Deadlift Touch n Go w/ straps",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 40,
+   "traps": 58,
+   "biceps": 0,
+   "lower_back": 74,
+   "glutes": 84,
+   "hamstrings": 70,
+   "quads": 64,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 73,
+  "family": "deadlift_sumo"
+ },
+ {
+  "name": "Sumo Stance RDL",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "T-Bar Row",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_tbar"
+ },
+ {
+  "name": "Tall Kneeling Glute Activation",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 86,
+   "hamstrings": 46,
+   "quads": 18,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "hip_thrust_barbell"
+ },
+ {
+  "name": "Tempo DB Press (5:0:5)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "bench_dumbbell"
+ },
+ {
+  "name": "Tempo High Bar Squat (5:0:0)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Tempo Squat (5:0:0)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Tempo Stiff Leg Deadlift (5:0:0)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 25,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 80,
+   "hamstrings": 90,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 32
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "rdl"
+ },
+ {
+  "name": "Tempo Wide Grip Bench (5:0:0)",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 88,
+   "shoulders": 50,
+   "triceps": 70,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 85,
+   "strength": 60,
+   "peaking": 32
+  },
+  "general_intensity": 70,
+  "family": "bench_barbell_flat"
+ },
+ {
+  "name": "Tib Raises",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 95,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "tibialis_raise"
+ },
+ {
+  "name": "Tib Raises (KB)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 95,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "tibialis_raise"
+ },
+ {
+  "name": "Tire Flip",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 40,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 56,
+   "biceps": 30,
+   "lower_back": 70,
+   "glutes": 70,
+   "hamstrings": 0,
+   "quads": 66,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "strongman_load"
+ },
+ {
+  "name": "Trap Bar Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 93,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Tricep Kick Back",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_pushdown"
+ },
+ {
+  "name": "Tricep Pushdown",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 90,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "triceps_pushdown"
+ },
+ {
+  "name": "Underhand Grip Chest Supported Rows",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_chest_supported"
+ },
+ {
+  "name": "Underhand Grip Seal Rows",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_chest_supported"
+ },
+ {
+  "name": "Upright Rows",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 64,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 70,
+   "biceps": 30,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 90,
+   "bridge": 45,
+   "strength": 25,
+   "peaking": 10
+  },
+  "general_intensity": 28,
+  "family": "shrug"
+ },
+ {
+  "name": "V-Ups",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_hanging_raise"
+ },
+ {
+  "name": "Viking Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_press_strongman"
+ },
+ {
+  "name": "Waiter's Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 72,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 42,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Weighted Situps",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 30,
+   "glutes": 15,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 80
+  },
+  "phase": {
+   "hypertrophy": 60,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 35
+  },
+  "general_intensity": 26,
+  "family": "core_cable_crunch"
+ },
+ {
+  "name": "Wide Grip Seated Row",
+  "barbell": false,
+  "machine": true,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_seated_cable"
+ },
+ {
+  "name": "Yates Rows",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 42,
+   "triceps": 0,
+   "lats": 80,
+   "traps": 62,
+   "biceps": 55,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 85,
+   "bridge": 66,
+   "strength": 50,
+   "peaking": 20
+  },
+  "general_intensity": 55,
+  "family": "row_barbell_bentover"
+ },
+ {
+  "name": "Yoke Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 72,
+   "biceps": 0,
+   "lower_back": 72,
+   "glutes": 52,
+   "hamstrings": 0,
+   "quads": 62,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 52
+  },
+  "phase": {
+   "hypertrophy": 56,
+   "bridge": 60,
+   "strength": 48,
+   "peaking": 22
+  },
+  "general_intensity": 74,
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Z Press",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 28,
+   "shoulders": 90,
+   "triceps": 68,
+   "lats": 0,
+   "traps": 45,
+   "biceps": 0,
+   "lower_back": 22,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 46
+  },
+  "phase": {
+   "hypertrophy": 38,
+   "bridge": 66,
+   "strength": 90,
+   "peaking": 74
+  },
+  "general_intensity": 90,
+  "family": "ohp_barbell_standing"
+ },
+ {
+  "name": "Zercher Deadlift",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 42,
+   "traps": 68,
+   "biceps": 0,
+   "lower_back": 84,
+   "glutes": 84,
+   "hamstrings": 80,
+   "quads": 52,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 44
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 85,
+  "family": "deadlift_conventional"
+ },
+ {
+  "name": "Zercher Squat",
+  "barbell": true,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 28,
+   "biceps": 0,
+   "lower_back": 48,
+   "glutes": 72,
+   "hamstrings": 45,
+   "quads": 88,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 42
+  },
+  "phase": {
+   "hypertrophy": 46,
+   "bridge": 80,
+   "strength": 78,
+   "peaking": 46
+  },
+  "general_intensity": 82,
+  "family": "squat_barbell_back"
+ },
+ {
+  "name": "Rowing Erg (Zone 2)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 25,
+   "traps": 0,
+   "biceps": 15,
+   "lower_back": 20,
+   "glutes": 0,
+   "hamstrings": 25,
+   "quads": 30,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 55,
+   "bridge": 60,
+   "strength": 45,
+   "peaking": 30
+  },
+  "general_intensity": 40,
+  "energy_system": "aerobic",
+  "family": null
+ },
+ {
+  "name": "Stationary Bike (Zone 2)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 25,
+   "hamstrings": 20,
+   "quads": 35,
+   "calves": 15,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 55,
+   "bridge": 60,
+   "strength": 45,
+   "peaking": 30
+  },
+  "general_intensity": 38,
+  "energy_system": "aerobic",
+  "family": null
+ },
+ {
+  "name": "Ski Erg (Zone 2)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 25,
+   "lats": 30,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 15,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 20
+  },
+  "phase": {
+   "hypertrophy": 55,
+   "bridge": 60,
+   "strength": 45,
+   "peaking": 30
+  },
+  "general_intensity": 42,
+  "energy_system": "aerobic",
+  "family": null
+ },
+ {
+  "name": "Incline Treadmill Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 20,
+   "hamstrings": 15,
+   "quads": 20,
+   "calves": 25,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 55,
+   "bridge": 60,
+   "strength": 45,
+   "peaking": 30
+  },
+  "general_intensity": 35,
+  "energy_system": "aerobic",
+  "family": null
+ },
+ {
+  "name": "Elliptical (Zone 2)",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 20,
+   "hamstrings": 20,
+   "quads": 25,
+   "calves": 15,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 55,
+   "bridge": 60,
+   "strength": 45,
+   "peaking": 30
+  },
+  "general_intensity": 37,
+  "energy_system": "aerobic",
+  "family": null
+ },
+ {
+  "name": "Easy Run",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 20,
+   "hamstrings": 25,
+   "quads": 25,
+   "calves": 30,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 55,
+   "bridge": 60,
+   "strength": 45,
+   "peaking": 30
+  },
+  "general_intensity": 45,
+  "energy_system": "aerobic",
+  "family": null
+ },
+ {
+  "name": "Assault Bike Intervals",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 480,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 20,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 30,
+   "hamstrings": 25,
+   "quads": 40,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 90,
+  "energy_system": "anaerobic",
+  "family": null
+ },
+ {
+  "name": "KB Swings",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 20,
+   "biceps": 0,
+   "lower_back": 35,
+   "glutes": 55,
+   "hamstrings": 45,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 80,
+  "energy_system": "anaerobic",
+  "family": null
+ },
+ {
+  "name": "Battle Ropes",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 35,
+   "triceps": 0,
+   "lats": 25,
+   "traps": 0,
+   "biceps": 20,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 25
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 82,
+  "energy_system": "anaerobic",
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Burpees",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 25,
+   "shoulders": 25,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 30,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 20
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 85,
+  "energy_system": "anaerobic",
+  "family": null
+ },
+ {
+  "name": "Box Jumps",
+  "barbell": false,
+  "machine": false,
+  "set_type": "rep",
+  "unit_duration": null,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 35,
+   "hamstrings": 20,
+   "quads": 45,
+   "calves": 30,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 80,
+  "energy_system": "anaerobic",
+  "family": null
+ },
+ {
+  "name": "Jump Rope",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 300,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 15,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 0,
+   "hamstrings": 0,
+   "quads": 0,
+   "calves": 40,
+   "tibialis": 15,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 75,
+  "energy_system": "anaerobic",
+  "family": null
+ },
+ {
+  "name": "Prowler Sprint",
+  "barbell": false,
+  "machine": false,
+  "set_type": "carry",
+  "unit_duration": 40,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 40,
+   "hamstrings": 30,
+   "quads": 50,
+   "calves": 20,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 60,
+   "peaking": 55
+  },
+  "general_intensity": 92,
+  "energy_system": "anaerobic",
+  "family": "carry_farmer"
+ },
+ {
+  "name": "Easy Walk",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 10,
+   "hamstrings": 0,
+   "quads": 10,
+   "calves": 10,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 40
+  },
+  "general_intensity": 15,
+  "energy_system": "neat",
+  "family": null
+ },
+ {
+  "name": "Easy Cycle",
+  "barbell": false,
+  "machine": false,
+  "set_type": "cardio",
+  "unit_duration": 600,
+  "muscles": {
+   "pecs": 0,
+   "shoulders": 0,
+   "triceps": 0,
+   "lats": 0,
+   "traps": 0,
+   "biceps": 0,
+   "lower_back": 0,
+   "glutes": 10,
+   "hamstrings": 0,
+   "quads": 12,
+   "calves": 0,
+   "tibialis": 0,
+   "abs": 0
+  },
+  "phase": {
+   "hypertrophy": 50,
+   "bridge": 55,
+   "strength": 45,
+   "peaking": 40
+  },
+  "general_intensity": 18,
+  "energy_system": "neat",
+  "family": null
+ }
+]

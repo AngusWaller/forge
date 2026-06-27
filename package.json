@@ -1,0 +1,42 @@
+{
+  "name": "forge-expo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/slider": "5.2.0",
+    "@wuba/react-native-echarts": "^3.0.1",
+    "echarts": "^5.5.1",
+    "expo": "~56.0.12",
+    "expo-audio": "~56.0.12",
+    "expo-blur": "~56.0.3",
+    "expo-haptics": "~56.0.3",
+    "expo-linear-gradient": "~56.0.4",
+    "expo-notifications": "~56.0.18",
+    "expo-sqlite": "~56.0.5",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-body-highlighter": "^3.2.0",
+    "react-native-gesture-handler": "~2.31.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-svg": "15.15.4",
+    "react-native-webview": "13.16.1",
+    "zrender": "^5.6.0"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "test": "NODE_NO_WARNINGS=1 node --import ./test/setup.mjs --test test/macro.test.mjs test/ordering.test.mjs test/selection.test.mjs",
+    "test:macro": "NODE_NO_WARNINGS=1 node --import ./test/setup.mjs --test test/macro.test.mjs",
+    "test:ordering": "NODE_NO_WARNINGS=1 node --import ./test/setup.mjs --test test/ordering.test.mjs",
+    "test:selection": "NODE_NO_WARNINGS=1 node --import ./test/setup.mjs --test test/selection.test.mjs",
+    "macro:dump": "NODE_NO_WARNINGS=1 node --import ./test/setup.mjs test/dump-macro.mjs"
+  },
+  "private": true,
+  "devDependencies": {
+    "expo-mcp": "~0.2.1"
+  }
+}
